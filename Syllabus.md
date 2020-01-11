@@ -11,8 +11,7 @@ This class takes place in the Winter/Spring Semester of 2020. The format will be
 ## Prerequisites 
 
 * Access to a laptop capable of running R and RStudio 
-* You have previous programming experience and skill
-* You know R and/or are willing to learn it
+* You have previous programming experience and skill 
 * Knowledge and use of other languages is fine BUT course content will be delivered in R 
 
 ## Class Info
@@ -22,7 +21,7 @@ This class takes place in the Winter/Spring Semester of 2020. The format will be
 | **Course Title**            | Software Engineering                                         | 
 | **Location**                | Grace Crum Rollins 311                                    |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
-| **Class Schedule**          | 01/18/18 - 05/03/18, Thursdays, 5:00 - 6:50 PM                 |
+| **Class Schedule**          | 01/18/18 - 05/03/18, Wednesday, 5:00 - 6:50 PM                 |
 | **Instructor Office Hours** | Fridays, 2:00-3:00 PM, GCR 366 or by arrangement               |
 
 
@@ -67,9 +66,3 @@ The homework assignment is due by the indicated due date included with the assig
 ## Final Project
 
 This will be discussed in greater detail during the first class but here is a summary. This course includes a final project presentation which is scheduled to occur on the last day of class. Time allotted is 20 minutes though you can take longer if necessary. Remember that this is the culmination of your work over the semester thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). Speak with the instructor about possible topics. 
-
-* A PDF version of the summary presentation
-* Any reproducible research documents you created along the way
-* Code you wrote in support of the project (this can be a .Rmd file or Notebook)
-* An R Package if you take that approach
-* Supporting data sources (pointers to original raw data as well as any databases you created)
