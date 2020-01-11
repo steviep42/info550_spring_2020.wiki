@@ -65,4 +65,4 @@ The homework assignment is due by the indicated due date included with the assig
 
 ## Final Project
 
-This will be discussed in greater detail during the first class but here is a summary. This course includes a final project presentation which is scheduled to occur on the last day of class. Time allotted is 20 minutes though you can take longer if necessary. Remember that this is the culmination of your work over the semester thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). Speak with the instructor about possible topics. 
+This will be discussed in greater detail during the first class. This course includes a final project presentation which represents the larger part of the grade. This is the culmination of your work over the semester thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). Speak with the instructor about possible topics. 
