@@ -13,7 +13,7 @@
 | 03/04/20 | Crime Data Walkthrough | |
 | 03/11/20 | **Spring Break - No Class** | |
 | 03/18/20 | Sentiment Analysis | |
-| 03/25/20 | Intro to Modeling | |
+| 03/25/20 | Machine Learning | |
 | 04/01/20 | Guest Lecture and Clustering Methods | |
 | 04/08/20 | Amazon Web Services | |
 | 04/15/20 | Software Objects in R | |
