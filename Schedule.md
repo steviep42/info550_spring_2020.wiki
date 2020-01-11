@@ -1,7 +1,7 @@
 ## Schedule 
 ### The content and sequence of material is subject to change at instructor's discretion and availability of guest lecture volunteers
 
-| Topic(s)  | Supplemental | 
+| Date | Topic(s) | Supplemental | 
 | ---------|-----------|----------------| 
 | 01/15/20 | Introduction and Project Discussion  || 
 | 01/22/20 | Git for Software Management  |  |  
