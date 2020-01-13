@@ -7,3 +7,4 @@
 ### Instructor
 
 * [Steve Pittard](mailto:wsp@emory.edu) 
+* [Alex Edwards](mailto:alex.edwards@emory.edu)
