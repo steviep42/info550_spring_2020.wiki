@@ -1,7 +1,6 @@
 ### INFO 550 - Software Engineering
 
 * [Syllabus](Syllabus)
-
 * [Schedule](Schedule)
 
 ### Instructor
