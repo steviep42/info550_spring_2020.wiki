@@ -20,9 +20,10 @@ This class takes place in the Winter/Spring Semester of 2020. The schedule below
 | ----------------------------|---------------------------------------------------------------| 
 | **Course Title**            | Software Engineering                                         | 
 | **Location**                | Grace Crum Rollins 311                                    |  
-| **Instructor**              | Steve Pittard wsp@emory.edu                                   |
-| **Class Schedule**          | 01/18/18 - 05/03/18, Wednesday, 5:00 - 6:50 PM                 |
-| **Instructor Office Hours** | Fridays, 2:00-3:00 PM, GCR 366 or by arrangement               |
+| **Instructor**             | Steve Pittard wsp@emory.edu                                   |
+| **Instructor** | Alex Edwards Graphics Tour |
+| **Class Schedule**          | 01/16/20 - 05/06/20, Wednesday, 5:00 - 6:50 PM                 |
+| **Instructor Office Hours** | By arrangement               |
 
 
 ## Textbook
