@@ -6,7 +6,7 @@ Emory University
 
 This course seeks to teach principles of software engineering through hands-on experience in constructing a “real life” project. During this course, the student will be exposed to a variety of programming technologies, analysis frameworks, and reproducible research tools. We will examine the role of Cloud Computing service models and how it can accelerate the pace of research. Students will acquire hands on exposure and experience with machine learning techniques such as clustering and regression as well as natural language processing. Students will use their acquired knowledge to develop a final project application that will address some substantial problem or interest emerging within ‘big data contexts”. 
 
-This class takes place in the Winter/Spring Semester of 2020. The format will be a mixture of lectures and labs. The schedule below represents the intended content although the instructor may elect to substitute in topics as deemed appropriate. 
+This class takes place in the Winter/Spring Semester of 2020. The schedule below represents the intended content although the instructor may elect to change, remove, add, or substitute in topics as deemed appropriate. 
 
 ## Prerequisites 
 
@@ -27,7 +27,7 @@ This class takes place in the Winter/Spring Semester of 2020. The format will be
 
 ## Textbook
 
-There is no official textbook for this course though the publications might be helpful. However, I will also discuss the availability of high quality, open source, FREE documentation for R so it is recommended that you wait until after the first session before considering the purchase of any books. Also keep in mind that Emory offers a subscription to the technical series of Safari publications which includes many books on R, Python, and Data Science. All Emory students, faculty, and staff can access this via [this link](https://proxy.library.emory.edu/login?url=http://proquest.safaribooksonline.com/?uicode=emory)
+There is no official textbook for this course though the publications might be helpful. However, I will also discuss the availability of high quality, open source, FREE documentation for R so it is recommended that you wait until after the first session before considering the purchase of any books. 
 
 * [R for Beginners](https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf), Paradis, E.
 * [A Beginner's Guide to R](http://www.amazon.com/Beginners-Guide-Use-Alain-Zuur/dp/0387938362), Zuur, Ieno, Meesters
@@ -37,8 +37,9 @@ There is no official textbook for this course though the publications might be h
 
 ## Grading
 
-* Homework assignment: 20% 
-* Final Project and associated in class presentation 80% 
+* Homework Assignment: 20% 
+* Mid Term Project Assessment: %10
+* Final Project and associated in class presentation 70% 
 
 ## Grade Scale
 
@@ -65,4 +66,4 @@ The homework assignment is due by the indicated due date included with the assig
 
 ## Final Project
 
-This will be discussed in greater detail during the first class. This course includes a final project presentation which represents the larger part of the grade. This is the culmination of your work over the semester thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). Speak with the instructor about possible topics. 
+This course includes a final project presentation which represents the larger part of the grade. This will be discussed in greater detail during class.
