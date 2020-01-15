@@ -39,7 +39,7 @@ There is no official textbook for this course though the publications might be h
 ## Grading
 
 * Homework Assignment: 20% 
-* Mid Term Project Assessment: %10
+* Mid Term Project Assessment: 10%
 * Final Project and associated in class presentation 70% 
 
 ## Grade Scale
