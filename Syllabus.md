@@ -4,9 +4,9 @@ Rollins School of Public Health
 Department of Biostatistics and Bioinformatics 
 Emory University
 
-This course seeks to teach principles of software engineering through hands-on experience in constructing a “real life” project. During this course, the student will be exposed to a variety of programming technologies, analysis frameworks, and reproducible research tools. We will examine the role of Cloud Computing service models and how it can accelerate the pace of research. Students will acquire hands on exposure and experience with machine learning techniques such as clustering and regression as well as natural language processing. Students will use their acquired knowledge to develop a final project application that will address some substantial problem or interest emerging within ‘big data contexts”. 
+This course seeks to teach principles of software engineering through hands-on experience in constructing a “real life” project. During this course, the student will be exposed to a variety of programming technologies, analysis frameworks, and reproducible research tools. We will examine the role of Cloud Computing service models and how it can accelerate the pace of research. 
 
-This class takes place in the Winter/Spring Semester of 2020. The schedule below represents the intended content although the instructor may elect to change, remove, add, or substitute in topics as deemed appropriate. 
+Students will acquire hands on exposure and experience with machine learning techniques such as clustering and regression as well as natural language processing. Students will use their acquired knowledge to develop a final software project that will address some substantial problem or interest emerging within ‘big data contexts”. This class takes place in the Winter/Spring Semester of 2020. The schedule below represents the intended content although the instructor may elect to change, remove, add, or substitute in topics as deemed appropriate. 
 
 ## Prerequisites 
 
