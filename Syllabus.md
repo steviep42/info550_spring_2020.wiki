@@ -35,7 +35,6 @@ There is no official textbook for this course though the publications might be h
 * [Applied Epidemiology Using R](https://tbrieder.org/epidata/course_reading/e_aragon.pdf), Aragon, Thomas
 * [Software for Data Analysis: Programming with R](https://www.amazon.com/Software-Data-Analysis-Programming-Statistics/dp/1441926127), Chambers, John
 
-
 ## Grading
 
 * Homework Assignment: 20% 
@@ -65,7 +64,7 @@ The homework assignment is due by the indicated due date included with the assig
 
 ## Final Project
 
-This course includes a final project presentation which represents the larger part of the grade. This will be discussed in greater detail during class.
+This course includes a final project presentation which represents the larger part of the grade. This will be discussed in greater detail during class. For purposes of the final project, it is important for students to verify that their laptop will work with the projection equipment in GCR 311. Please consult Rollins IT well in advance of the presentation should you need any adapters to display information from your laptop. 
 
 
 ## RSPH Policies
