@@ -67,9 +67,12 @@ The homework assignment is due by the indicated due date included with the assig
 
 This course includes a final project presentation which represents the larger part of the grade. This will be discussed in greater detail during class.
 
-The instructors which to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with us and the Office for Equity and Inclusion, 404-727-9877.  
 
 ## RSPH Policies
+
+### Inclusion
+
+The instructors which to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with us and the Office for Equity and Inclusion, 404-727-9877.  
 
 ### Accessibility and Accommodations
 
