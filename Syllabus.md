@@ -69,11 +69,9 @@ This course includes a final project presentation which represents the larger pa
 
 ## RSPH Policies
 
-### Inclusion
+### Accessibility and Accommodations
 
 The instructors which to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with us and the Office for Equity and Inclusion, 404-727-9877.  
-
-### Accessibility and Accommodations
 
 Accessibility Services works with students who have disabilities to provide reasonable accommodations. In order to receive consideration for reasonable accommodations, you must contact the Office of Accessibility Services (OAS). It is the responsibility of the student to register with OAS. Please note that accommodations are not retroactive and that disability accommodations are not provided until an accommodation letter has been processed. 
 
